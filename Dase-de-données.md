@@ -1,0 +1,1 @@
+expliquer comment il fonctionne, créer un accès pour le client (accès de modif de la bdd), pq l'avoir choisi, différence entre une bdd noSQL et SQL.
