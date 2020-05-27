@@ -8,4 +8,4 @@
 
 * ### Heroku:  
   * https://devcenter.heroku.com/articles/getting-started-with-python
-  * 
+  * https://www.youtube.com/watch?v=ex7vAsmCk8o
