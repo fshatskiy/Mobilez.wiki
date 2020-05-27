@@ -1,0 +1,1 @@
+# Conclusion au sein du groupe
